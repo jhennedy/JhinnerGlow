@@ -1,0 +1,692 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/tom-select@2.6.2/dist/css/tom-select.bootstrap5.min.css">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="/style.css">
+    <title>Productos-JhinerGlow</title>
+</head>
+<body  class="d-flex flex-column min-vh-100">
+    <header>
+        <nav class=" container-fluid navbar navbar-expand-xl fixed-top mt-0" style="height:100px">
+<div class="container-fluid mi-nav">
+    <img src="/imagenes/logo/JhinerGlow Logo v2.png" alt="Logo" class="w-25 ms-5" >
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarText" aria-controls="navbarText" aria-expanded="false" aria-label="Toggle navigation">
+    <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse justify-content-center" id="navbarText">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0 gap-4 mx-auto " >
+        <li class="nav-item">
+        <a class="nav-link  mi-nav-link" aria-current="page" href="/inicio.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link mi-nav-link active"  href="/productos.html">Productos</a>
+        </li>
+        
+        <li class="nav-item">
+        <a class="nav-link mi-nav-link" href="/contactanos.html">Contáctanos</a>
+        </li>
+    </ul>
+    <span class="navbar-text gap-5 d-flex p-5">
+        <a class="rounded-circle align-items-center justify-content-center p-1 d-flex  iconoN" data-bs-target="#bolsita" data-bs-toggle="modal"><i class="bi bi-bag"></i></a>
+        <a class="rounded-circle align-items-center justify-content-center p-1 d-flex  iconoN"><i class="bi bi-search"></i></a>
+    </span>
+    </div>
+</div>
+</nav>
+    </header>
+
+    <main>
+
+    <div class="py-0 d-flex flex-column justify-content-end" style="background-color:#f3f7fd; height:400px; ">
+<h2 class="mt-0 p-3 text-center fs-6 fw-bolder" style="color:#c6587a; ">CATÁLOGO</h2>
+<h1 class=" text-center fs-3 fw-bold"  style="color:#3d1f2d">Nuestros Productos</h1>
+<p class="text-center fs-6" style="color:#907280">Descubre nuestra amplia selección de cosméticos y herramientas de belleza de alta calidad.</p>
+
+</div>
+
+<div class="py-0 " style="background-color:#fff7f9;">
+
+    <div class="container py-3 ">
+<div class="row align-items-center g-3 my-5">
+    <div class="col-md">
+    <div class="input-group">
+        <span class="input-group-text bg-white border-end-0">
+        <i class="bi bi-search"></i>
+        </span>
+        <input type="text"
+        class="form-control border-start-0 rounded-end-pill"
+        placeholder="Buscar productos...">
+    </div>
+    </div>
+
+    <div class="col-auto">
+    <button class="btn rounded-pill px-4  mibtn-js btn-filtro" data-category="todos">
+    Todos
+    </button>
+    </div>
+
+    <div class="col-auto">
+    <button class="btn btn-outline-secondary rounded-pill px-4 mibtn-js btn-filtro" data-category="labios">
+    Labios
+    </button>
+    </div>
+
+    <div class="col-auto">
+    <button class="btn btn-outline-secondary rounded-pill px-4 mibtn-js btn-filtro" data-category="ojos">
+    Ojos
+    </button>
+    </div>
+
+    <div class="col-auto">
+    <button class="btn btn-outline-secondary rounded-pill px-4 mibtn-js btn-filtro"data-category="rostro">
+    Rostro
+    </button>
+    </div>
+
+    <div class="col-auto">
+    <button class="btn btn-outline-secondary rounded-pill px-4 mibtn-js btn-filtro" data-category="herramientas">
+    Herramientas
+    </button>
+    </div>
+
+  </div>
+</div>
+
+<div class="d-flex flex-wrap justify-content-center gap-4 my-4" id="contenedor-productos">
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="labios">
+    <img src="./imagenes/Productos1/Lip-elf.jpg" class="card-img-top rounded-4" alt="lip oil elf">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Glow Reviver Lip Oil Elf</h5>
+      <p class="card-text" style="color:#907280;">Lip oil hidratante con acabado brillante y fórmula ligera. Nutre, suaviza y aporta un brillo natural para unos labios radiantes durante todo el día.</p>
+      <a class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-target="#staticBackdrop" data-bs-toggle="modal">Ver opciones</a>
+    </div>
+  </div> 
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/basematificante-yanbal.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Base Matificante Yanbal</h5>
+      <p class="card-text" style="color:#907280">Base de alta cobertura con acabado mate duradero. Controla la grasa y minimiza poros sin resecar ni recargar la piel.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#baseYambal">Ver opciones</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/corrector-1stscene-atenea.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Corrector 1st Scene Atenea</h5>
+      <p class="card-text" style="color:#907280">Corrector hidratante de alta cobertura. Camufla ojeras e imperfecciones aportando luminosidad sin marcar líneas de expresión.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#correctorAtenea">Ver opciones</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="ojos">
+    <img src="./imagenes/Productos1/sombrasfirst-12-atenea.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Paleta de Sombras First (12 Tonos) Atenea</h5>
+      <p class="card-text" style="color:#907280">Paleta compacta con 12 sombras neutras. De suave textura, ideal para definir la mirada e iluminar el rostro.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#paleta12"><i class="bi bi-bag"></i> Agregar al carrito</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/baseaura-trendy.jpg" class="card-img-top rounded-4" alt="lip oil elf">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Base Aura Trendy</h5>
+      <p class="card-text" style="color:#907280;">Base fluida de acabado mate natural. Unifica la piel, controla el brillo y disimula imperfecciones con una sensación ligera todo el día.</p>
+      <a class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-target="#BaseTrendy" data-bs-toggle="modal">Ver opciones</a>
+    </div>
+  </div> 
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/basehumide-montoc.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Base Humide Montoc</h5>
+      <p class="card-text" style="color:#907280">Base hidratante de cobertura ligera y acabado jugoso. Nutre la piel y brinda un aspecto fresco, radiante y natural al instante.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#baseHumide">Ver opciones</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/basestay-OG.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Base Stay Matte OG</h5>
+      <p class="card-text" style="color:#907280">Base de alta cobertura con acabado terciopelo. Matifica al instante y mantiene la piel impecable y libre de brillo por horas.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#Basestay">Ver opciones</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="labios">
+    <img src="./imagenes/Productos1/lipoil-sheglam.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Lip Oil Sheglam</h5>
+      <h2 style="color:#c6587a" class="fs-5 fw-bolder">$32.000</h2>
+      <p class="card-text" style="color:#907280">Tratamiento de labios con acabado brillante y textura sedosa. Nutre al instante y deja un brillo jugoso y natural todo el día.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#lipsheglam"><i class="bi bi-bag"></i> Agregar al carrito</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="rostro">
+    <img src="./imagenes/Productos1/corrector-bloomshel.jpg" class="card-img-top rounded-4" alt="lip oil elf">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Corrector Bloom Bloomshell</h5>
+      <p class="card-text" style="color:#907280;">Corrector neutralizador de fórmula cremosa. Corrige el tono, atenúa ojeras y aporta luz para una mirada descansada.</p>
+      <a class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-target="#correctBlom" data-bs-toggle="modal">Ver opciones</a>
+    </div>
+  </div> 
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="herramientas">
+    <img src="./imagenes/Productos1/brochas-atenea.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Set de Brochas Atenea</h5>
+      <p class="card-text" style="color:#907280">Kit de brochas de pelo sintético ultra suave. Ideal para aplicar y difuminar productos líquidos, cremosos o en polvo con acabado profesional.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#lipsheglam"><i class="bi bi-bag"></i> Agregar al carrito</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="ojos">
+    <img src="./imagenes/Productos1/paleta-atenea-majestic.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Paleta Majestic Atenea</h5>
+      <h2 style="color:#c6587a" class="fs-5 fw-bolder">$96.000</h2>
+      <p class="card-text" style="color:#907280">Paleta de sombras con tonos mates y satinados. Alta pigmentación y textura sedosa que se difumina sin esfuerzo.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#lipsheglam"><i class="bi bi-bag"></i> Agregar al carrito</a>
+    </div>
+  </div>
+
+  <div class="card rounded-4 product-start item-producto" style="width: 16rem;" data-categoria="ojos">
+    <img src="./imagenes/Productos1/pestañina-cafe-ani-k.jpg" class="card-img-top rounded-4" alt="...">
+    <div class="card-body d-flex flex-column justify-content-between">
+      <h5 class="card-title fs-6" style="color:#3d1f2d">Pestañina Café Brown Paradise Ani-K</h5>
+      <h2 style="color:#c6587a" class="fs-5 fw-bolder">$24.000</h2>
+      <p class="card-text" style="color:#907280">Pestañina café a prueba de agua. Aporta largo, volumen y mantiene el rizo elevado para una mirada suave y definida.</p>
+      <a href="#" class="btn rounded-4 text-white fw-bolder mibntOp" data-bs-toggle="modal" data-bs-target="#pestañinacafe"><i class="bi bi-bag"></i> Agregar al carrito</a>
+    </div>
+  </div>
+</div>
+
+
+
+    </main>
+
+    <footer class="mt-auto">
+    <div class="container ps-4 " >
+    <div class="row d-flex ps-5 ">
+
+    <div class="col-md-3">
+    <img src="/imagenes/logo/JhinerGlow Logo v2.png" alt="Logo" class="w-75" >
+    <a class="navbar-brand text-white" href="#">"Porque cada mujer merece sentirse <br> extraordinaria." 
+        <br>Tu tienda de belleza de <br> confianza desde 2018.</a>
+    </div>
+
+    <div class="col-md-3 pb-4">
+        <h5 class="text-white p-4">Navegación</h5>
+
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+        <a class="nav-link  text-white" aria-current="page" href="/inicio.html">Inicio</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="/productos.html">Productos</a>
+        </li>
+        
+        <li class="nav-item">
+        <a class="nav-link text-white" href="/contactanos.html">Contáctanos</a>
+        </li>
+    </ul>
+    </div>
+
+    <div class="col-md-3 pb-4">
+        <h5 class="text-white p-4">Categorías</h5>
+
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0 list-unstyled ps-0">
+        <li class="nav-item">
+        <a class="nav-link text-white " href="#">Labios</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="#">Ojos</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="#">Rostro</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="#">Herramientas</a>
+        </li>
+        <li class="nav-item">
+        <a class="nav-link text-white" href="#">Kits y Sets</a>
+        </li>
+    </ul>
+    </div>
+
+    <div class="col-md-3">
+    <h5 class="text-white p-3 ">Contacto</h5>
+    <div class="d-flex gap-3">
+
+    <div class="row">
+    <a class="nav-link text-white" href="https://wa.me/qr/MBIUWPLR4WNFK1" target="_blank"><i class="bi bi-whatsapp fs-3"></i></a>
+
+    <a class="nav-link text-white" href="https://www.instagram.com/jhennedy_97" target="_blank"><i class="bi bi-instagram fs-3"></i></a>
+    </div>
+    <div class="row">
+    <a class="nav-link text-white" href="https://www.facebook.com/share/14i6bkLxxST/" target="_blank"><i class="bi bi-facebook fs-3"></i></a>
+
+    <a class="nav-link text-white" href="https://www.tiktok.com/@jhennedy7" target="_blank"><i class="bi bi-tiktok fs-3"></i></a>
+    </div>
+
+    </div>
+</div>
+</div>
+ <div class="row">
+    <hr class="text-white">
+    
+    <p class="col-md-6 text-white">© 2024 Bellarose. Todos los derechos reservados.</p>
+
+    <a href="#" class="col-md-2 nav-link text-white fw-normal">Política de Privacidad</a>
+    <a href="#" class="col-md-2 nav-link text-white fw-normal">Términos y Condiciones</a>
+    <a href="#" class="col-md-2 nav-link text-white fw-normal">Cookies</a>
+    </div>
+
+    </footer>
+
+
+<!-- Modal -->
+<div class="modal fade" id="staticBackdrop" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="staticBackdropLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/Lip-elf-tonos.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Labios</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="staticBackdropLabel" style="color:#3d1f2d">e.l.f. Glow Reviver Lip Oil</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$50.000</h2>
+        <p class="card-text" style="color:#907280">Consigue labios suaves, hidratados y con un brillo natural gracias a la fórmula ligera y no pegajosa del Lip Oil de e.l.f. Enriquecido con ingredientes humectantes, ayuda a nutrir los labios mientras aporta un acabado luminoso y saludable.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">Crystal Clear - transparente.</option>
+  <option value="2">Pink Quartz - rosa suave.</option>
+  <option value="3">Rose Envy - rosa rosado intenso.</option>
+  <option value="4">Coral Fixation - coral cálido.</option>
+  <option value="5">Jam Session - baya/morado suave.</option>
+  <option value="6">Honey Talks - nude miel.</option>
+  <option value="7">Red Delicious - rojo translúcido.</option>
+  <option value="8">Cherry Kiss - rojo cereza.</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+
+<!-- Modal -->
+<div class="modal fade" id="baseYambal" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="baseYambalLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/basematifi-tonos-yanbal.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="baseYambalLabel" style="color:#3d1f2d">Base Matificante  Yanbal</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$65.000</h2>
+        <p class="card-text" style="color:#907280">Obtén una piel uniforme con acabado mate de larga duración. Su fórmula de alta cobertura ayuda a controlar la grasa, minimizar la apariencia de los poros y mantener un aspecto impecable.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">1N</option>
+  <option value="2">2N</option>
+  <option value="3">2C</option>
+  <option value="4">3N</option>
+  <option value="5">3C</option>
+  <option value="6">4N</option>
+  <option value="7">4C</option>
+  <option value="8">5N</option>
+  <option Value="9">5C</option>
+  <option Value="10">6N</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="correctorAtenea" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="correctorAteneaLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/corrector-1stAtenea-tonos.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="correctorAteneaLabel" style="color:#3d1f2d">Corrector 1st Scene  Atenea</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$49.000</h2>
+        <p class="card-text" style="color:#907280">Corrector hidratante de alta cobertura que ayuda a disimular ojeras, manchas e imperfecciones. Su fórmula aporta luminosidad sin marcar líneas de expresión.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">Cinamon.</option>
+  <option value="2">Beige.</option>
+  <option value="3">Vainilla</option>
+  <option value="4">Nude</option>
+  <option value="5">Neutralizer</option>
+  <option value="6">CutCrease</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="BaseTrendy" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="BaseTrendyLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/baseaura-trendy-tonos.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="BaseTrendyLabel" style="color:#3d1f2d">Base Aura  Trendy</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$30.000</h2>
+        <p class="card-text" style="color:#907280">Consigue un acabado mate natural y uniforme con la Base Aura de Trendy. Su fórmula ligera ayuda a controlar el brillo, difuminar imperfecciones y mantener la piel cómoda durante todo el día.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">01</option>
+  <option value="2">02</option>
+  <option value="3">03</option>
+  <option value="4">04</option>
+  <option value="5">06</option>
+  <option value="6">09</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+<!-- Modal -->
+<div class="modal fade" id="baseHumide" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="baseHumideLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/basehumide-montoc.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="baseHumideLabel" style="color:#3d1f2d">Base Humide  Montoc</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$45.000</h2>
+        <p class="card-text" style="color:#907280">Base hidratante de cobertura ligera que aporta un acabado fresco y luminoso. Su fórmula ayuda a nutrir la piel mientras realza su aspecto natural y saludable.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">100</option>
+  <option value="2">200</option>
+  <option value="3">300</option>
+  <option value="4">400</option>
+  <option value="5">500</option>
+  <option value="6">700</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="Basestay" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="BasestayLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/basestay-OG-tonos.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="BasestayLabel" style="color:#3d1f2d">Base Stay Matte  OG</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$48.000</h2>
+        <p class="card-text" style="color:#907280">Base de alta cobertura con acabado aterciopelado que unifica el tono de la piel y controla el brillo. Ideal para lucir un maquillaje impecable por horas.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">100</option>
+  <option value="2">200</option>
+  <option value="3">300</option>
+  <option value="4">400</option>
+  <option value="5">500</option>
+  <option value="6">700</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+<!-- Modal -->
+<div class="modal fade" id="correctBlom" data-bs-backdrop="static" data-bs-keyboard="false" tabindex="-1" aria-labelledby="correctBlomLabel" aria-hidden="true">
+  <div class="modal-dialog">
+    <div class="modal-content">
+      <div class="modal-header">
+      </div>
+      <div class="modal-body">
+        <button type="button" class="btn-close py-3 mibtn-x mb-2" data-bs-dismiss="modal" aria-label="Close" style="margin-left:430px"></button>
+        <!--tarjeta-->
+
+<div class="card mb-3" style="max-width: 540px;">
+  <div class="row g-0">
+    <div class="col-md-4">
+      <img src="/imagenes/Productos2/corrector-tonos-blommshell.jpg" class="img-fluid rounded-start" alt="..." >
+    </div>
+    <div class="col-md-8">
+      <div class="card-body">
+        <p class="card-text"><small class="text-body-secondary">Rostro</small></p>
+        <h5 class="modal-title fs-4 fw-bold" id="correctBlomLabel" style="color:#3d1f2d">Corrector Bloom  Bloomshell</h5>
+        <h2 style="color:#c6587a" class="fs-5 fw-bolder">$24.000</h2>
+        <p class="card-text" style="color:#907280">Corrector de textura cremosa diseñado para neutralizar el tono de la piel y reducir la apariencia de ojeras. Deja un acabado natural, iluminado y uniforme.</p>
+
+<div class="row">
+  <select class="form-select col-9" id="tonos" aria-label="Default select example">
+  <option selected disabled>Selecciona el tono:</option>
+  <option value="1">00</option>
+  <option value="1">01</option>
+  <option value="2">02</option>
+  <option value="3">03</option>
+  <option value="4">04</option>
+  <option value="5">05</option>
+  <option value="6">07</option>
+  <option value="6">07</option>
+</select>
+
+        <button type="button" class="btn col-3 mt-3 text-white fw-bolder mibtnA" data-bs-dismiss="modal"><i class="bi bi-bag"></i>  Agregar al carrito</button>
+</div>
+
+      </div>
+    </div>
+  </div>
+</div>
+</div> 
+</div> 
+</div> 
+</div>
+
+
+
+    <script src="../../assets/vendor/aos/dist/aos.js"></script>
+
+
+
+    <script>
+  document.addEventListener('DOMContentLoaded', () => {
+    const botones = document.querySelectorAll('.btn-filtro');
+    const productos = document.querySelectorAll('.item-producto');
+
+    botones.forEach(boton => {
+      boton.addEventListener('click', () => {
+        const categoriaSeleccionada = boton.getAttribute('data-categoria');
+
+        botones.forEach(b => {
+          b.classList.remove('text-white');
+          b.classList.add('btn-outline-secondary');
+          b.style.backgroundColor = '';
+        });
+
+        boton.classList.remove('btn-outline-secondary');
+        boton.classList.add('text-white');
+        boton.style.backgroundColor = '#c6587a';
+
+        productos.forEach(producto => {
+          const categoriaProducto = producto.getAttribute('data-categoria');
+
+          if (categoriaSeleccionada === 'todos' || categoriaProducto === categoriaSeleccionada) {
+            producto.style.display = 'flex';
+          } else {
+            producto.style.display = 'none';
+          }
+        });
+      });
+    });
+  });
+</script>
+
+
+    <!--modal carrito-->
+<div class="modal fade" id="bolsita" style="background-color:rgb(250, 215, 241)">
+    <div class="modal-dialog modal-dialog-slideout modal-lg">
+        <div class="modal-content">
+            <div class="modal-header">
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="modal">
+                </button>
+            </div>
+            <div class="modal-body p-0">
+                <div class="cart-empty text-center py-5">
+                    <div class="empty-icon mx-auto mb-4 fs-1" style="color:#ff1493"><i class="bi bi-bag"></i></div>
+                    <h2 class="cart-title mb-3">Tu bolsa está vacío</h2>
+                    <p class="cart-description mx-auto mb-4"> Explora nuestra colección y encuentra los productos que te harán brillar.</p>
+                    <a href="/productos.html" class="btn mi-btn"><i class="bi bi-stars me-2"></i>Explorar productos</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+</body>
+</html>
